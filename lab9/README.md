@@ -382,9 +382,9 @@ To be eligible for **FULL MARKS**, you will need to satisfy the following:
 
 | Grade | Description|
 | ----- | -----------|
-| **Unsatisfactory** | 1. Scored 33% or less on the quiz `OR` <br> 2. Code was not submitted using the **matrix submitter** \(must also include the **link submission on Blackboard**\) `OR` <br>3. Did not PUSH at least 50% of the lab code working solution to your PRIVATE GitHub repository before end of lab period |
-| **Incomplete** | 1.  Scored more than 33% on the quiz `AND` <br>2. Code was submitted with the **matrix submitter** and **link posted on Blackboard** `AND` <br>3. Repository was updated with a working 50% or more of the solution by the end of class but does not yield a complete solution to the problem \(does not work as it should or is incomplete\)|
-| **Satisfactory** |1. Scored 50% or better on the quiz `AND`<br> 2.Code was submitted with the **matrix submitter** and **link posted on Blackboard** `AND` <br>3. Repository was updated by end of the lab `AND`<br> 4. Coded solution **solves the problem and addresses all the lab specifications** \(if a tester is used, it  score 100% pass rate\)|
+| **Unsatisfactory** | 1. Code was not submitted using the **matrix submitter** \(must also include the **link submission on Blackboard**\) `OR` <br>2. Did not PUSH at least 50% of the lab code working solution to your PRIVATE GitHub repository before end of lab period |
+| **Incomplete** | 1. Code was submitted with the **matrix submitter** and **link posted on Blackboard** `AND` <br>2. Repository was updated with a working 50% or more of the solution by the end of class but does not yield a complete solution to the problem \(does not work as it should or is incomplete\)|
+| **Satisfactory** |1. Code was submitted with the **matrix submitter** and **link posted on Blackboard** `AND` <br>2. Repository was updated by end of the lab `AND`<br> 3. Coded solution **solves the problem and addresses all the lab specifications** \(if a tester is used, it  score 100% pass rate\)|
 
 
 ### Rubric
